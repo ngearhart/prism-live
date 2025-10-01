@@ -1,0 +1,19 @@
+{
+  "name": "prism-live",
+  "version": "1.0.0",
+  "description": "Prism Live: Lightweight, extensible editable code editors. A work in progress, try it out at your own risk (and report bugs!) :)",
+  "main": "src/prism-live.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ngearhart/prism-live.git"
+  },
+  "author": "Lea Verou",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ngearhart/prism-live/issues"
+  },
+  "homepage": "https://github.com/ngearhart/prism-live#readme"
+}
